@@ -24,13 +24,13 @@ const ACTIVE_DESTINATIONS = [
     country: "Abroad / UAE & Dubai",
     roles: "Cyclist, Warehouse Picker, HVAC Technician",
     openings: "85+ Active",
-    tag: "Visa Ready",
+    tag: "Urgent",
   },
   {
     country: "Abroad / UAE & Dubai",
     roles: "Electrician, Plumber, Security Guards",
     openings: "50+ Active",
-    tag: "Direct Interview",
+    tag: "Urgent",
   },
 ];
 
