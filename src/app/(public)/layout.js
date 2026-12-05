@@ -14,7 +14,7 @@ export default function PublicLayout({ children }) {
 
       <div className="max-w-375 mx-auto">
         <Header />
-        {children}
+        <main className="mt-16 lg:mt-15">{children}</main>
         <Footer />
       </div>
     </>
